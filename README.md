@@ -20,6 +20,7 @@ SC-NC-HARDWARE — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-hardware)](https://api.reuse.software/info/github.com/anulum/sc-nc-hardware)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17634/badge)](https://www.bestpractices.dev/projects/17634)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986735.svg)](https://doi.org/10.5281/zenodo.24986735)
 
 SC-NC Hardware is being built as the hardware layer split out of SC-NeuroCore: the runtime bindings that connect a compiled network to a device, the trim tables that calibrate it, and the acquisition frames read back from it, through drivers, edge, analogue, memristive and spintronic paths. It imports SC-NC Core, SC-NC Data and SC-NC Compiler. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed hardware runtime, device driver, acquisition reader or qualified record schema.
 
@@ -79,7 +80,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
