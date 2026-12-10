@@ -10,7 +10,7 @@
 # Development-only tools: static quality, real CLI tests, strict rendering,
 # licensing, dependency security and source inventories. No domain dependencies.
 bandit==1.9.4
-coverage==7.17.5
+coverage==7.18.0
 cyclonedx-bom==7.5.0
 jsonschema==4.26.0
 markdown==3.11
@@ -27,9 +27,9 @@ PyYAML==6.0.3
 reuse==6.2.0
 ruff==0.16.10
 types-jsonschema==4.26.0.20260518
-types-Markdown==3.11.3.20261122
-types-PyYAML==6.0.12.20261122
-uv==0.13.10
+types-Markdown==3.11.4.20261206
+types-PyYAML==6.0.12.20261206
+uv==0.13.13
 zizmor==1.33.1
 
 # Required verified-source wheel builder for REUSE on Python 3.13.
