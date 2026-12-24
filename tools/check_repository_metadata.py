@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-hardware"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "aaa149678ce46b5d32698992694a4fa4fe9cac24bb4df3308f501ca8b05bd305"
+LOCK_SHA256 = "57e44835ae049150a9944f947655faf86b8955f92b8d6642f9aba6c091f5f1c4"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
