@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-HARDWARE",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "777ffa58617b3fd1a61082e12022de1015819dbb895b93038fd1bef189827933",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "aaa149678ce46b5d32698992694a4fa4fe9cac24bb4df3308f501ca8b05bd305",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
