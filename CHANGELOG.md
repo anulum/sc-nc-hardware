@@ -29,6 +29,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 - The documentation workflow publishes the validated documentation on GitHub Pages. Its validation job keeps read-only permissions and uploads the site it built; a new `pages` job, run only for a push to `main`, deploys that site with the pinned `actions/deploy-pages` and is the only job that holds `pages: write` and `id-token: write`. The workflow policy admits exactly that job and that upload, and refuses any other permission, environment, trigger, runner, action pin or input; `workflow-provenance.json` records both actions.
 - The open Dependabot updates are adopted: the development lock moves griffelib to 2.4.1, mkdocs-material to 9.8.2, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, packaging to 26.4, pre-commit to 4.7.0 and reuse to 6.3.0; the workflows pin github/codeql-action at v4.39.6. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock moves rpds-py to 2026.12.2. The dependency receipt records what moved, and every pinned digest follows the changed files.
+- The dependency chain is up to date: the development lock moves markdown to 3.11.5. The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Security
 
