@@ -13,6 +13,7 @@ SC-NC-HARDWARE — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SC-NC-HARDWARE — repository foundation
 3. **Device evidence:** every binding is checked against its target profile, and every claim about a device names the device run that supports it.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - public activation and release;
 - any claim beyond the records this repository qualifies.
 

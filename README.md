@@ -31,6 +31,7 @@ SC-NC Hardware is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 </p>
 
 **What does not exist yet:**
+
 - any code moved from SC-NeuroCore;
 - a registered runtime record schema;
 - an installed hardware runtime, device driver or acquisition reader.
@@ -54,12 +55,14 @@ SC-NC Hardware is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 **Code planned to move here from SC-NeuroCore,** package by package, when SC-NeuroCore's split import gate allows it: `hardware`, `drivers`, `edge`, `analog_bridge`, `memristor`, `spintronic`, `comm` and `hypervisor`.
 
 **Explicit non-claims and operating boundaries:**
+
 - No board, device, sensor or chip is attached or driven by this foundation.
 - A binding or trim table describes a device; it does not prove the device behaves as described.
 
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -80,6 +83,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
@@ -113,6 +117,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
