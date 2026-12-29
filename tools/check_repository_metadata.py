@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-HARDWARE"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-hardware"
-LOCK_SHA256 = "e1c2642300f847b695bbd12994ad6ce240952efd453f35c51baca26c3b2ab54c"
+LOCK_SHA256 = "d1d01c2a381c8329c7e2f10753f83ba184eadc3907669de4da66681866d6a0a8"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
